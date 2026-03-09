@@ -1,7 +1,7 @@
 name: ki_browser
 description: "KIBrowser"
 version: 0.0.1
-homepage:
+homepage: https://github.com/smartwalle/ki_browser
 
 environment:
   sdk: ">=2.17.0 <4.0.0"
