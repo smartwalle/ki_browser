@@ -1,23 +1,23 @@
-import 'dart:html' as html;
+import 'package:web/web.dart';
 
 class KIWindow {
   void open(String url) {
-    html.window.open(url, "");
+    window.open(url, "");
   }
 }
 
 class KIHistory {
   void replace(String? url) {
-    html.window.history.replaceState(null, "", url);
+    window.history.replaceState(null, "", url);
   }
 }
 
 class KILocation {
-  String get href => html.window.location.href;
+  String get href => window.location.href;
 
-  String get origin => html.window.location.origin;
+  String get origin => window.location.origin;
 
-  void replace(String? url) {
-    html.window.location.replace(url);
+  void replace(String url) {
+    window.location.replace(url);
   }
 }

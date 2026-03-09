@@ -11,5 +11,5 @@ class KILocation {
 
   String get origin => "";
 
-  void replace(String? url) {}
+  void replace(String url) {}
 }
